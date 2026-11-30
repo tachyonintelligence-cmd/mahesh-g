@@ -1,2 +1,5 @@
-# mahesh-g
-Digital visiting card — Mahesh G [cb:dfa39b91-753a-4cc5-9ce8-105c0f2a37e3]
+# Mahesh G — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/mahesh-g/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
