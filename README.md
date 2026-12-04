@@ -1,5 +1,5 @@
 # Mahesh G — Digital Visiting Card
 
-Live site: https://tachyonintelligence-cmd.github.io/mahesh-g/
+Live site: https://mahesh.tachyonintelligence.info/
 
 Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
